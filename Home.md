@@ -1,1 +1,8 @@
-Drew's Tech Journal
+# Drew's Tech Journal
+## Course Journal
+(SYS-140-02)
+
+***
+
+
+
